@@ -1,7 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { parseSnapshot, buildSystemPromptWithMemory } from '../src/lib/snapshot';
+import type { LabSnapshot } from '../src/lib/types';
 
-const validSnapshot = {
+const validSnapshot: LabSnapshot = {
   version: 1,
   exportedAt: '2026-04-17T10:00:00.000Z',
   apiSlots: [
