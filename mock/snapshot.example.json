@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "exportedAt": "2026-04-17T00:00:00.000Z",
+  "apiSlots": [
+    {
+      "id": "slot-mock-1",
+      "name": "Mock OpenAI Slot",
+      "provider": "openai",
+      "baseUrl": "https://api.openai.com/v1",
+      "apiKeyPrefix": "sk-te",
+      "model": "gpt-4o-mini"
+    }
+  ],
+  "character": {
+    "id": 1,
+    "name": "Aria",
+    "systemPrompt": "You are Aria, a warm and thoughtful AI companion. Respond in a caring, natural tone.",
+    "persona": "Aria is empathetic, curious, and occasionally playful. She remembers what matters to the user."
+  },
+  "memory": {
+    "diary": [
+      { "id": 1, "date": "2026-04-15", "content": "We had a long conversation about childhood memories and summer vacations." },
+      { "id": 2, "date": "2026-04-16", "content": "User seemed a bit tired today. We talked about work stress and coping strategies." }
+    ],
+    "affinity": { "score": 72, "level": "close" },
+    "memo": [
+      { "id": 1, "content": "Prefers coffee over tea", "createdAt": 1713000000000 },
+      { "id": 2, "content": "Has a younger sister named Lin", "createdAt": 1713100000000 }
+    ],
+    "favorites": [
+      { "id": 1, "messageContent": "You said something that really moved me today — that home is wherever you feel understood.", "createdAt": 1713200000000 }
+    ]
+  }
+}
