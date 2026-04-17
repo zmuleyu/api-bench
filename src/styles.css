@@ -1,0 +1,30 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; font-size: 14px; background: #0f0f13; color: #e4e4e7; min-height: 100vh; }
+#app { display: flex; flex-direction: column; height: 100vh; }
+
+.tab-bar { display: flex; gap: 2px; background: #18181b; padding: 8px 12px 0; border-bottom: 1px solid #27272a; }
+.tab-btn { padding: 6px 16px; border: none; background: transparent; color: #a1a1aa; cursor: pointer; border-radius: 6px 6px 0 0; font-size: 13px; }
+.tab-btn.active { background: #27272a; color: #f4f4f5; }
+
+.panel { display: none; flex: 1; overflow: auto; padding: 16px; }
+.panel.active { display: flex; flex-direction: column; gap: 12px; }
+
+.card { background: #18181b; border: 1px solid #27272a; border-radius: 8px; padding: 12px; }
+.card h3 { font-size: 12px; font-weight: 600; color: #a1a1aa; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+
+button { padding: 6px 14px; border: none; border-radius: 6px; cursor: pointer; font-size: 13px; }
+.btn-primary { background: #6366f1; color: white; }
+.btn-primary:hover { background: #4f46e5; }
+.btn-sm { padding: 3px 10px; font-size: 12px; }
+
+textarea, input, select { background: #09090b; border: 1px solid #27272a; color: #e4e4e7; border-radius: 6px; padding: 6px 10px; font-size: 13px; width: 100%; }
+textarea { resize: vertical; font-family: inherit; }
+
+.result-grid { display: grid; gap: 12px; }
+.result-card { background: #09090b; border: 1px solid #27272a; border-radius: 6px; padding: 10px; }
+.result-card .meta { font-size: 11px; color: #71717a; margin-bottom: 6px; }
+.result-card .content { white-space: pre-wrap; line-height: 1.6; }
+
+.timeline { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #71717a; }
+.timeline .event { display: flex; gap: 8px; }
+.timeline .time { color: #6366f1; font-family: monospace; width: 80px; }
